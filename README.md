@@ -22,6 +22,8 @@ Interactive Excel dashboard analyzing EV charging behavior, charging efficiency,
 - Feature Engineering
 - XLOOKUP / VLOOKUP
 - SUMIFS / COUNTIFS
+- Count functions
+- IF function
 - PivotTables
 - PivotCharts
 - Slicers
@@ -50,11 +52,9 @@ Interactive Excel dashboard analyzing EV charging behavior, charging efficiency,
 ## Key Insights
 
 - Moderate users represent the largest EV charging segment.
-- Lower-income users show a higher proportion of default risk.
 - High-risk users experience higher charging cost per kilometer.
 - Low-risk users travel farther per charging session, indicating better charging efficiency.
 - Higher app engagement appears associated with improved charging efficiency.
-- Poor payment reliability strongly aligns with elevated financial risk.
 
 ## Dataset Information
 
